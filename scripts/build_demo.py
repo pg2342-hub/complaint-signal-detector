@@ -156,7 +156,7 @@ CSS = """
 .head h1{margin:40px 0 14px}
 .head .lead{max-width:42em}
 .head .meta{margin:10px 0 0;font:400 13.5px/1.5 var(--mono);color:var(--ink-2)}
-.board{margin:32px 0 0;border:1px solid var(--rule);border-radius:16px;background:#fbfaf6;overflow:hidden;scroll-margin-top:24px}
+.board{margin:32px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden;scroll-margin-top:24px}
 .vline{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:center;padding:22px 24px 18px}
 .vline h2{all:unset;display:block;font:400 34px/1.1 var(--serif)}
 .vline p{grid-column:1/-1;margin:0;font-size:17px;max-width:48em}
